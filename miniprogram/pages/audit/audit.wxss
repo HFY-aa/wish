@@ -1,0 +1,29 @@
+.audit-head { position: relative; display: flex; justify-content: space-between; padding: 20rpx 0 42rpx; }
+.display-title.small { margin-top: 18rpx; font-size: 52rpx; }
+.risk-seal { width: 136rpx; height: 136rpx; margin-top: 20rpx; border: 8rpx double var(--red); color: var(--red); border-radius: 50%; display: flex; align-items: center; justify-content: center; text-align: center; font-weight: 700; font-size: 30rpx; line-height: 1.1; transform: rotate(9deg); }
+.intent-card { padding: 30rpx; }
+.card-index, .section-title { font-size: 20rpx; letter-spacing: 5rpx; color: var(--red); font-family: "FangSong", serif; }
+.intent-text { margin-top: 24rpx; font-family: "STKaiti", serif; font-size: 34rpx; line-height: 1.65; }
+.section-title { margin: 54rpx 0 22rpx; }
+.scenario-stack { display: grid; gap: 14rpx; }
+.scenario-card { display: flex; align-items: flex-start; gap: 22rpx; padding: 24rpx; color: var(--paper); background: var(--ink); animation-delay: .1s; }
+.scenario-no { color: #d1b56c; font-size: 26rpx; font-style: italic; }
+.scenario-text { flex: 1; font-size: 27rpx; line-height: 1.6; }
+.risk-list { padding: 10rpx 28rpx; }
+.risk-row { display: flex; gap: 22rpx; align-items: center; padding: 24rpx 0; border-bottom: 2rpx dashed rgba(29,36,34,.22); }
+.risk-row:last-child { border-bottom: 0; }
+.axis-badge { flex: none; width: 64rpx; height: 64rpx; display: grid; place-items: center; border: 3rpx solid var(--jade); color: var(--jade); font-size: 30rpx; font-weight: 700; }
+.axis-badge.high { color: var(--red); border-color: var(--red); }
+.risk-body { display: flex; flex-direction: column; gap: 7rpx; font-size: 24rpx; line-height: 1.45; }
+.risk-level { font-size: 19rpx; color: var(--muted); letter-spacing: 3rpx; }
+.question-zone { margin: 58rpx -28rpx 34rpx; padding: 38rpx 28rpx; background: var(--jade); }
+.section-title.dark { margin: 0 0 28rpx; color: #e2ca8c; }
+.question-card { position: relative; margin-bottom: 24rpx; padding: 30rpx 24rpx 26rpx; background: var(--paper); }
+.question-number { position: absolute; right: 18rpx; top: 12rpx; color: rgba(185,56,47,.2); font-size: 68rpx; font-style: italic; }
+.question-prompt { position: relative; max-width: 88%; font-family: "STKaiti", serif; font-size: 30rpx; line-height: 1.5; }
+.option-grid { display: flex; flex-wrap: wrap; gap: 12rpx; margin-top: 24rpx; }
+.option { width: auto; min-height: auto; margin: 0; padding: 12rpx 16rpx; line-height: 1.45; border-radius: 0; border: 2rpx solid rgba(29,36,34,.28); background: transparent; color: var(--ink); font-family: "FangSong", serif; font-size: 22rpx; }
+.option.selected { color: var(--paper); background: var(--red); border-color: var(--red); }
+.custom-answer { margin-top: 20rpx; padding: 18rpx 4rpx; border-bottom: 2rpx solid var(--ink); font-size: 25rpx; }
+.final-btn { margin-top: 24rpx; }
+.ai-label { margin-top: 22rpx; text-align: center; }

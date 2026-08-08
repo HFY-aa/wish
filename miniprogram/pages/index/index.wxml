@@ -1,0 +1,57 @@
+<view class="page-shell home-page">
+  <view class="masthead rise-in">
+    <view class="office-mark">W</view>
+    <view>
+      <view class="eyebrow">WISHLINT · 愿望校准局</view>
+      <view class="bureau-line">受理编号：由宇宙随机分配</view>
+    </view>
+  </view>
+
+  <view class="hero rise-in">
+    <view class="display-title">不服从<br/><text>调剂</text></view>
+    <view class="hero-note">把愿望交给调剂大师<br/>先挑漏洞，再盖章。</view>
+    <view class="red-stamp">拒绝<br/>擦边实现</view>
+  </view>
+
+  <view class="paper-card form-sheet rise-in">
+    <view class="form-header">
+      <text>愿望原件</text>
+      <text class="serial">WL—01</text>
+    </view>
+    <textarea
+      class="wish-input"
+      value="{{wishText}}"
+      maxlength="{{maxLength}}"
+      placeholder="例如：希望我今年暴富……"
+      placeholder-class="wish-placeholder"
+      bindinput="onInput"
+      auto-height
+      show-confirm-bar="false"
+    />
+    <view class="input-meta">
+      <text>请勿填写身份证、手机号或详细住址</text>
+      <text>{{length}} / {{maxLength}}</text>
+    </view>
+    <button class="primary-btn submit-btn" disabled="{{loading || length < 2}}" bindtap="submitWish">
+      <text>开始防调剂扫描</text><text class="arrow">→</text>
+    </button>
+  </view>
+
+  <view class="examples rise-in">
+    <view class="section-label">常见送审件 / 点一下试试</view>
+    <view class="example-row">
+      <button wx:for="{{examples}}" wx:key="*this" class="example-chip" data-value="{{item}}" bindtap="useExample">{{item}}</button>
+    </view>
+  </view>
+
+  <view class="method-note">
+    <view class="method-no">08</view>
+    <view>
+      <view class="method-title">八道校准</view>
+      <view class="method-copy">人 · 意 · 事 · 时 · 质 · 路 · 价 · 权</view>
+    </view>
+    <text wx:if="{{demoMode}}" class="demo-badge">本地演示模式</text>
+  </view>
+
+  <view class="fine-print disclaimer">WishLint 是意图澄清工具，不预测命运，也不保证现实结果。愿望要落地，仍需要你的判断与行动。</view>
+</view>

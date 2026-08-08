@@ -1,0 +1,17 @@
+.result-head { position: relative; padding: 20rpx 0 42rpx; }
+.display-title.small { margin-top: 16rpx; font-size: 54rpx; }
+.passed-stamp { position: absolute; right: 8rpx; top: 22rpx; padding: 18rpx 16rpx; border: 7rpx double var(--red); color: var(--red); transform: rotate(8deg); font-size: 24rpx; font-weight: 700; letter-spacing: 3rpx; }
+.passed-stamp.confirmed { animation: stamp-in .55s both; }
+.prayer-sheet { padding: 0 32rpx 30rpx; }
+.sheet-top { margin: 0 -32rpx 24rpx; padding: 20rpx 26rpx; display: flex; justify-content: space-between; background: var(--ink); color: var(--paper); font-size: 20rpx; letter-spacing: 4rpx; }
+.prayer-input, .prayer-text { width: 100%; min-height: 340rpx; padding: 18rpx 4rpx; font-family: "STKaiti", "KaiTi", serif; font-size: 34rpx; line-height: 1.85; color: var(--ink); }
+.signature-line { display: flex; justify-content: space-between; padding-top: 18rpx; border-top: 2rpx dashed rgba(29,36,34,.35); color: var(--muted); font-size: 20rpx; }
+.safeguard-zone { margin: 38rpx 0 22rpx; padding: 28rpx; color: var(--paper); background: var(--jade); }
+.zone-title { margin-bottom: 20rpx; color: #dfc27c; font-size: 22rpx; letter-spacing: 4rpx; }
+.safeguard-zone .tag { color: var(--paper); border-color: rgba(255,255,255,.55); background: rgba(255,255,255,.08); }
+.residual { margin-bottom: 30rpx; padding: 26rpx; }
+.residual-title { margin-bottom: 14rpx; color: var(--red); font-size: 22rpx; letter-spacing: 4rpx; }
+.residual-row { font-size: 23rpx; line-height: 1.7; color: var(--muted); }
+.action-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16rpx; }
+.share-note, .footer-label { margin-top: 20rpx; text-align: center; color: var(--muted); font-size: 19rpx; line-height: 1.55; }
+.legal-note { margin-top: 28rpx; padding: 20rpx; border: 2rpx solid rgba(29,36,34,.18); }

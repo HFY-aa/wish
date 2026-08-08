@@ -1,0 +1,29 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/history/history",
+    "pages/audit/audit",
+    "pages/result/result",
+    "pages/share/share"
+  ],
+  "window": {
+    "navigationBarTitleText": "WishLint",
+    "navigationBarBackgroundColor": "#f4eedf",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#ece4d3",
+    "backgroundTextStyle": "dark"
+  },
+  "tabBar": {
+    "color": "#746d61",
+    "selectedColor": "#b9382f",
+    "backgroundColor": "#f7f1e5",
+    "borderStyle": "black",
+    "list": [
+      { "pagePath": "pages/index/index", "text": "审愿处" },
+      { "pagePath": "pages/history/history", "text": "封愿档案" }
+    ]
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json",
+  "lazyCodeLoading": "requiredComponents"
+}

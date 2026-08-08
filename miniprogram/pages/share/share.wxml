@@ -1,0 +1,17 @@
+<view class="page-shell share-page">
+  <view wx:if="{{loading}}" class="loading-state">正在核验分享凭证……</view>
+  <view wx:elif="{{error}}" class="paper-card error-state"><view class="expired-stamp">失效</view><view>{{error}}</view><button class="primary-btn" bindtap="startMine">我也要审愿</button></view>
+  <view wx:else class="share-wrap rise-in">
+    <view class="eyebrow">WISHLINT · VERIFIED WISH</view>
+    <view class="paper-card shared-sheet">
+      <view class="share-ribbon">防调剂封愿卡</view>
+      <view class="quote-mark">愿</view>
+      <view class="shared-prayer">{{share.finalPrayer}}</view>
+      <view class="shared-meta"><text>由本人阅读并确认</text><text>{{share.displayDate}}</text></view>
+      <view class="share-seal">已校准</view>
+    </view>
+    <view class="ai-label">AI辅助整理，已由用户确认</view>
+    <view class="fine-print share-disclaimer">此卡只用于表达与分享，不代表对现实结果的预测或保证。</view>
+    <button class="primary-btn" bindtap="startMine">把我的愿望也送去审一遍</button>
+  </view>
+</view>

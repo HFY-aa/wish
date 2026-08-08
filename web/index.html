@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f1ecdf">
+  <meta name="description" content="WishLint 清愿——看清愿心，让愿望有所指。">
+  <title>WishLint · 防调剂许愿引擎</title>
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./serenity.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="sutra-field" aria-hidden="true">
+    <span style="--x:4%;--delay:-8s;--duration:34s">观自在菩萨　行深般若波罗蜜多时　照见五蕴皆空　度一切苦厄</span>
+    <span style="--x:13%;--delay:-23s;--duration:41s">色不异空　空不异色　色即是空　空即是色</span>
+    <span style="--x:83%;--delay:-14s;--duration:38s">心无挂碍　无挂碍故　无有恐怖　远离颠倒梦想</span>
+    <span style="--x:93%;--delay:-31s;--duration:46s">揭谛　揭谛　波罗揭谛　波罗僧揭谛　菩提萨婆诃</span>
+    <span class="sutra-faint" style="--x:72%;--delay:-4s;--duration:52s">诸行无常　诸法无我　寂静安然　愿心澄明</span>
+  </div>
+  <div class="incense-haze" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#" id="brandHome" aria-label="返回 WishLint 首页">
+      <span class="brand-mark">W</span>
+      <span><strong>WISHLINT</strong><small>清愿 · 观心</small></span>
+    </a>
+    <div class="top-actions">
+      <span class="prototype-badge" id="runtimeBadge">API 待配置 · 本地规则</span>
+      <button class="text-button" id="openArchive" type="button">私密档案 <span id="archiveCount">0</span></button>
+    </div>
+  </header>
+
+  <main class="app-shell">
+    <aside class="process-rail" aria-label="审愿流程">
+      <div class="rail-title">三重静观</div>
+      <ol>
+        <li class="active" data-progress="input"><span>一</span><div><b>起愿</b><small>如实写下心中所愿</small></div></li>
+        <li data-progress="audit"><span>二</span><div><b>观愿</b><small>看见言语留下的空隙</small></div></li>
+        <li data-progress="result"><span>三</span><div><b>成愿</b><small>澄清并亲自确认</small></div></li>
+      </ol>
+      <div class="rail-seal" aria-hidden="true"><i></i><span>愿心<br>澄明</span></div>
+      <p>看清所愿<br>尊重因缘<br>仍需行动</p>
+    </aside>
+
+    <section class="workspace">
+      <section class="view active" id="inputView" aria-labelledby="inputTitle">
+        <div class="hero-grid">
+          <div class="hero-copy reveal">
+            <p class="kicker">A QUIET PLACE FOR CLEAR WISHES</p>
+            <h1 id="inputTitle">愿有所指<br><em>心有所安</em></h1>
+            <p class="lead">先看清愿心，再写下愿望。<br>把模糊留在纸上，把清明带回生活。</p>
+          </div>
+          <div class="hero-stamp reveal delay-1" aria-hidden="true"><span>一念清明</span>清愿</div>
+        </div>
+
+        <form class="paper form-sheet reveal delay-2" id="wishForm">
+          <div class="form-cap"><span>一念起 · 原愿</span><span>WISH · 01</span></div>
+          <label for="wishInput">祈愿</label>
+          <textarea id="wishInput" maxlength="300" placeholder="希望能够中500万" required></textarea>
+          <div class="input-meta"><span>请勿填写身份证、手机号、银行卡或详细住址</span><span><b id="wishLength">0</b> / 300</span></div>
+          <div class="form-footer">
+            <button class="primary-button" id="auditButton" type="submit" disabled><span>静心观愿</span><span>›</span></button>
+          </div>
+        </form>
+
+        <div class="examples reveal delay-3">
+          <span>从一句愿望开始</span>
+          <div>
+            <button class="example-chip" type="button">希望我今年暴富</button>
+            <button class="example-chip" type="button">希望考上理想大学</button>
+            <button class="example-chip" type="button">希望找到一份好工作</button>
+            <button class="example-chip" type="button">希望遇到合适的伴侣</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="view" id="auditView" aria-labelledby="auditTitle" hidden>
+        <div class="section-heading">
+          <div><p class="kicker">SEE THE SPACE BETWEEN WORDS</p><h2 id="auditTitle">静观愿心<br><em>看见空隙</em></h2></div>
+          <button class="back-button" id="backToInput" type="button">← 返回原愿</button>
+        </div>
+
+        <div class="audit-grid audit-grid-single">
+          <article class="paper risk-docket">
+            <div class="form-cap"><span>二念观 · 愿心</span><span id="riskSerial">WISH · 02</span></div>
+            <p class="intent-label">这句话背后，你真正向往的也许是</p>
+            <p class="intent-summary" id="intentSummary"></p>
+            <div class="risk-list" id="riskList"></div>
+          </article>
+
+        </div>
+
+        <form class="questions" id="questionForm">
+          <div class="questions-heading"><div><span>再问自己</span><h3>只澄清真正重要的事</h3></div><b id="questionCount">0 / 3</b></div>
+          <div id="questionList"></div>
+          <button class="primary-button wide" id="compileButton" type="submit" disabled><span>愿心已明，生成愿文</span><span>›</span></button>
+        </form>
+      </section>
+
+      <section class="view" id="resultView" aria-labelledby="resultTitle" hidden>
+        <div class="section-heading result-heading">
+          <div><p class="kicker">A WISH, CLEARLY HELD</p><h2 id="resultTitle">愿文已成<br><em>由心确认</em></h2></div>
+          <div class="verified-mark" aria-label="已经过规则复核">已观照</div>
+        </div>
+
+        <div class="result-grid">
+          <article class="paper final-paper">
+            <div class="form-cap"><span>三念成 · 愿文</span><span>FINAL · BY YOU</span></div>
+            <label for="finalPrayer">你可以继续编辑；最终文字由你确认</label>
+            <textarea id="finalPrayer" maxlength="500"></textarea>
+            <div class="input-meta"><span>建议保留主体、现实结果、合理路径和代价边界</span><span><b id="prayerLength">0</b> 字</span></div>
+          </article>
+
+          <aside class="safeguard-card">
+            <span class="panel-index">已经澄清的愿望边界</span>
+            <div class="tag-list" id="safeguardList"></div>
+            <div class="residual"><b>仍需本人判断</b><p>现实仍有不可控因素。文字只能帮助澄清意图，不能保证结果。</p></div>
+          </aside>
+        </div>
+
+        <div class="result-actions">
+          <button class="primary-button" id="saveWish" type="button"><span>确认并收藏</span><span>愿</span></button>
+          <button class="blessing-button" id="makeBlessingCard" type="button"><span>挂上祈愿树</span><span aria-hidden="true">牌</span></button>
+          <button class="secondary-button" id="copyWish" type="button">复制祈愿文</button>
+          <button class="text-button start-over" id="startOver" type="button">重新审一个愿望</button>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <footer>
+    <span>WISHLINT · 清愿</span>
+    <p>借经文意境安住片刻；工具只澄清意图，不承诺现实结果。</p>
+    <span>愿清楚 · 心安定 · 行真实</span>
+  </footer>
+
+  <dialog id="archiveDialog">
+    <div class="dialog-head"><div><p class="kicker">PRIVATE ARCHIVE</p><h2>私密档案</h2></div><button id="closeArchive" type="button" aria-label="关闭">×</button></div>
+    <p class="dialog-note" id="archiveMode">只保存在当前浏览器的 localStorage 中，不会上传。</p>
+    <div id="archiveList" class="archive-list"></div>
+  </dialog>
+
+  <dialog id="blessingDialog" class="blessing-dialog">
+    <div class="dialog-head blessing-dialog-head">
+      <div><p class="kicker">A WISH TO KEEP</p><h2>祈福牌</h2></div>
+      <button id="closeBlessing" type="button" aria-label="关闭祈福牌">×</button>
+    </div>
+    <div class="blessing-stage" aria-label="祈福牌预览">
+      <div class="blessing-branch" aria-hidden="true"></div>
+      <div class="tree-canopy canopy-left" aria-hidden="true"></div>
+      <div class="tree-canopy canopy-right" aria-hidden="true"></div>
+      <div class="distant-tag distant-tag-one" aria-hidden="true">平安</div>
+      <div class="distant-tag distant-tag-two" aria-hidden="true">顺遂</div>
+      <div class="wind-trace wind-trace-one" aria-hidden="true"></div>
+      <div class="wind-trace wind-trace-two" aria-hidden="true"></div>
+      <div class="plaque-hanger" id="plaqueHanger">
+        <div class="blessing-cord" aria-hidden="true"><i></i><b></b></div>
+        <article class="wish-plaque" id="wishPlaque">
+          <span class="plaque-hole" aria-hidden="true"></span>
+          <div class="plaque-inner">
+            <p class="plaque-cap">一 念 清 愿</p>
+            <p class="plaque-wish" id="plaqueWish"></p>
+            <div class="plaque-foot"><span>由用户确认</span><b aria-hidden="true">愿</b></div>
+          </div>
+        </article>
+        <div class="blessing-tassel" aria-hidden="true"><i></i><span></span></div>
+      </div>
+    </div>
+    <p class="blessing-note">牌面采用你当前编辑后的愿文，仅用于保存与纪念，不代表现实结果保证。</p>
+    <div class="blessing-actions">
+      <button class="primary-button" id="downloadBlessing" type="button"><span>保存祈福牌</span><span>↓</span></button>
+      <button class="secondary-button" id="dismissBlessing" type="button">返回愿文</button>
+    </div>
+    <canvas id="blessingCanvas" width="1080" height="1440" hidden></canvas>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="./config.js" defer></script>
+  <script src="./api-client.js" defer></script>
+  <script src="./app.js" defer></script>
+</body>
+</html>

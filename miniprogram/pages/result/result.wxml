@@ -1,0 +1,45 @@
+<view class="page-shell result-page" wx:if="{{result}}">
+  <view class="result-head rise-in">
+    <view class="eyebrow">FINAL WISH · 封愿稿</view>
+    <view class="display-title small">愿望已校准</view>
+    <view class="passed-stamp {{confirmedWish ? 'confirmed' : ''}}">{{confirmedWish ? '已封存' : '待确认'}}</view>
+  </view>
+
+  <view class="paper-card prayer-sheet rise-in">
+    <view class="sheet-top"><text>自然祈愿文</text><text>WL—FINAL</text></view>
+    <textarea
+      wx:if="{{!readOnly}}"
+      class="prayer-input"
+      value="{{finalPrayer}}"
+      maxlength="600"
+      auto-height
+      bindinput="onPrayerInput"
+      show-confirm-bar="false"
+    />
+    <view wx:else class="prayer-text">{{finalPrayer}}</view>
+    <view class="signature-line">
+      <text>由本人阅读并确认</text><text>{{length}} 字</text>
+    </view>
+  </view>
+
+  <view class="safeguard-zone rise-in">
+    <view class="zone-title">已经锁死的调剂空间</view>
+    <view><text wx:for="{{result.lockedSafeguards}}" wx:key="*this" class="tag">{{item}}</text></view>
+  </view>
+
+  <view class="residual paper-card" wx:if="{{result.residualRisks.length}}">
+    <view class="residual-title">仍需本人判断</view>
+    <view wx:for="{{result.residualRisks}}" wx:key="*this" class="residual-row">· {{item}}</view>
+  </view>
+
+  <button wx:if="{{!confirmedWish}}" class="primary-btn" disabled="{{saving}}" bindtap="confirmWish">我已确认，正式封愿</button>
+  <view wx:else class="action-grid">
+    <button class="ghost-btn" bindtap="copyPrayer">复制祈愿文</button>
+    <button wx:if="{{!shareToken}}" class="secondary-btn" bindtap="prepareShare">生成30天分享卡</button>
+    <button wx:else class="secondary-btn" open-type="share">微信分享</button>
+  </view>
+
+  <view wx:if="{{shareToken}}" class="share-note">分享只包含最终祈愿文，不含原始愿望和审愿回答。有效期至 {{shareExpiresDisplay}}。</view>
+  <view class="ai-label footer-label">AI辅助整理，已由用户确认 · {{result.verificationStatus === 'repaired' ? '独立审计后修复' : '已完成独立审计'}}</view>
+  <view class="fine-print legal-note">这只是意图澄清工具，不保证愿望实现。涉及健康、法律、财务或安全事项时，请寻求合格专业人士的帮助。</view>
+</view>

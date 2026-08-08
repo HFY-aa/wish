@@ -1,0 +1,45 @@
+<view class="page-shell audit-page" wx:if="{{audit}}">
+  <view class="audit-head rise-in">
+    <view>
+      <view class="eyebrow">ANTI-ADJUSTMENT REPORT</view>
+      <view class="display-title small">发现 {{highCount}} 处<br/>高危空子</view>
+    </view>
+    <view class="risk-seal">需<br/>补件</view>
+  </view>
+
+  <view class="intent-card paper-card rise-in">
+    <view class="card-index">01 / 本意提取</view>
+    <view class="intent-text">{{audit.intentSummary}}</view>
+  </view>
+
+  <view class="section-title">如果被调剂，可能变成——</view>
+  <view class="scenario-stack">
+    <view wx:for="{{audit.adjustmentScenarios}}" wx:key="*this" class="scenario-card rise-in">
+      <text class="scenario-no">0{{index + 1}}</text>
+      <text class="scenario-text">{{item}}</text>
+    </view>
+  </view>
+
+  <view class="section-title">漏洞清单</view>
+  <view class="risk-list paper-card">
+    <view wx:for="{{audit.riskItems}}" wx:key="axis" class="risk-row">
+      <view class="axis-badge {{item.level}}">{{item.label}}</view>
+      <view class="risk-body"><text class="risk-level">{{item.level === 'high' ? '高风险' : item.level === 'medium' ? '待确认' : '低风险'}}</text><text>{{item.reason}}</text></view>
+    </view>
+  </view>
+
+  <view class="question-zone">
+    <view class="section-title dark">补齐关键条件 · 最多三问</view>
+    <view wx:for="{{questions}}" wx:for-index="qIndex" wx:key="id" class="question-card">
+      <view class="question-number">{{qIndex + 1}}</view>
+      <view class="question-prompt">{{item.prompt}}</view>
+      <view class="option-grid">
+        <button wx:for="{{item.options}}" wx:for-item="option" wx:for-index="optionIndex" wx:key="*this" class="option {{item.selected === option ? 'selected' : ''}}" data-index="{{qIndex}}" data-option="{{option}}" bindtap="chooseOption">{{option}}</button>
+      </view>
+      <input class="custom-answer" data-index="{{qIndex}}" value="{{item.custom}}" placeholder="或者写下你的答案" bindinput="customInput" />
+    </view>
+  </view>
+
+  <button class="primary-btn final-btn" disabled="{{!canSubmit || loading}}" bindtap="finalize">补件完成，生成封愿稿 →</button>
+  <view class="ai-label">本次扫描：{{audit.engineMode === 'ai' ? 'CloudBase AI' : '本地规则引擎'}} · 不展示模型思维链</view>
+</view>

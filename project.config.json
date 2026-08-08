@@ -1,0 +1,19 @@
+{
+  "appid": "touristappid",
+  "projectname": "WishLint 防调剂许愿引擎",
+  "description": "把愿望交给调剂大师挑漏洞",
+  "compileType": "miniprogram",
+  "miniprogramRoot": "miniprogram/",
+  "cloudfunctionRoot": "cloudfunctions/",
+  "setting": {
+    "es6": true,
+    "enhance": true,
+    "postcss": true,
+    "minified": true,
+    "urlCheck": true,
+    "compileHotReLoad": true,
+    "useCompilerPlugins": ["typescript"]
+  },
+  "simulatorType": "wechat",
+  "condition": {}
+}

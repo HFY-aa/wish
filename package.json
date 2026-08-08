@@ -1,0 +1,19 @@
+{
+  "name": "wishlint-mini-program",
+  "version": "0.1.0",
+  "private": true,
+  "description": "WishLint 防调剂许愿引擎微信小程序",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "web": "node scripts/serve-web.js",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test --test-isolation=none tests/*.test.js",
+    "test:eval": "node --test --test-isolation=none tests/eval.test.js"
+  },
+  "devDependencies": {
+    "miniprogram-api-typings": "^4.0.0",
+    "typescript": "^5.9.2"
+  }
+}

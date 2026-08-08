@@ -1,0 +1,12 @@
+node_modules/
+.DS_Store
+miniprogram_npm/
+.cloudbase/
+coverage/
+test-output/
+*.log
+project.private.config.json
+.vercel/
+.env
+.env.*
+!.env.example

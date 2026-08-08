@@ -1,0 +1,12 @@
+.loading-state, .error-state { margin-top: 100rpx; padding: 48rpx 30rpx; text-align: center; color: var(--muted); }
+.error-state .primary-btn { margin-top: 34rpx; }
+.expired-stamp { width: 110rpx; height: 110rpx; margin: 0 auto 26rpx; display: grid; place-items: center; border: 7rpx double var(--red); border-radius: 50%; color: var(--red); transform: rotate(-9deg); font-size: 30rpx; }
+.share-wrap { padding-top: 28rpx; }
+.shared-sheet { margin: 30rpx 0 24rpx; padding: 0 38rpx 44rpx; }
+.share-ribbon { margin: 0 -38rpx 32rpx; padding: 22rpx; text-align: center; color: var(--paper); background: var(--ink); font-size: 22rpx; letter-spacing: 8rpx; }
+.quote-mark { color: rgba(185,56,47,.2); font-family: "STKaiti", serif; font-size: 120rpx; line-height: .8; }
+.shared-prayer { position: relative; z-index: 1; margin-top: -20rpx; font-family: "STKaiti", serif; font-size: 35rpx; line-height: 1.9; }
+.shared-meta { margin-top: 36rpx; padding-top: 18rpx; border-top: 2rpx dashed rgba(29,36,34,.32); display: flex; justify-content: space-between; color: var(--muted); font-size: 19rpx; }
+.share-seal { position: absolute; right: 26rpx; bottom: 44rpx; padding: 14rpx; border: 6rpx double var(--red); color: var(--red); transform: rotate(-8deg); font-size: 22rpx; font-weight: 700; }
+.ai-label, .share-disclaimer { margin: 16rpx 0; text-align: center; }
+.share-wrap .primary-btn { margin-top: 32rpx; }

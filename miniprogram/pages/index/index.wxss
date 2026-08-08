@@ -1,0 +1,26 @@
+.home-page { padding-top: 28rpx; }
+.masthead { display: flex; gap: 20rpx; align-items: center; border-bottom: 2rpx solid rgba(29,36,34,.55); padding-bottom: 22rpx; animation-delay: .05s; }
+.office-mark { width: 70rpx; height: 70rpx; color: var(--paper); background: var(--ink); display: grid; place-items: center; font-size: 46rpx; font-weight: 700; font-style: italic; }
+.bureau-line { margin-top: 8rpx; color: var(--muted); font-size: 20rpx; letter-spacing: 2rpx; }
+.hero { position: relative; min-height: 350rpx; padding: 60rpx 0 40rpx; animation-delay: .12s; }
+.display-title text { color: var(--red); }
+.hero-note { position: absolute; right: 8rpx; top: 82rpx; text-align: right; font-family: "FangSong", serif; color: var(--muted); font-size: 25rpx; line-height: 1.65; }
+.red-stamp { position: absolute; right: 16rpx; bottom: 22rpx; width: 144rpx; height: 144rpx; border: 8rpx double var(--red); border-radius: 50%; color: var(--red); display: flex; align-items: center; justify-content: center; text-align: center; font-size: 30rpx; font-weight: 700; line-height: 1.1; animation: stamp-in .7s .35s both; }
+.form-sheet { padding: 0 30rpx 34rpx; animation-delay: .2s; }
+.form-header { margin: 0 -30rpx 18rpx; padding: 20rpx 28rpx; display: flex; justify-content: space-between; background: var(--ink); color: var(--paper); font-family: "FangSong", serif; letter-spacing: 6rpx; }
+.serial { color: #d7bf85; letter-spacing: 2rpx; }
+.wish-input { width: 100%; min-height: 220rpx; padding: 18rpx 4rpx; color: var(--ink); font-family: "STKaiti", "KaiTi", serif; font-size: 38rpx; line-height: 1.6; border-bottom: 2rpx dashed rgba(29,36,34,.35); }
+.wish-placeholder { color: #a69c8a; }
+.input-meta { display: flex; justify-content: space-between; padding: 16rpx 0 30rpx; font-size: 19rpx; color: var(--muted); }
+.submit-btn { justify-content: space-between; padding: 0 32rpx; }
+.arrow { font-size: 44rpx; }
+.examples { padding: 52rpx 0 26rpx; animation-delay: .28s; }
+.section-label { margin-bottom: 22rpx; font-size: 20rpx; color: var(--muted); letter-spacing: 4rpx; }
+.example-row { display: flex; gap: 12rpx; overflow-x: auto; padding-bottom: 8rpx; }
+.example-chip { flex: none; margin: 0; padding: 15rpx 20rpx; min-height: auto; line-height: 1.4; border-radius: 0; border: 2rpx solid rgba(29,36,34,.28); background: rgba(244,238,223,.72); font-family: "FangSong", serif; font-size: 23rpx; color: var(--ink); }
+.method-note { margin-top: 22rpx; padding: 22rpx; display: flex; align-items: center; gap: 22rpx; color: var(--paper); background: var(--jade); }
+.method-no { font-size: 62rpx; line-height: 1; color: #d8c287; font-style: italic; }
+.method-title { font-size: 28rpx; font-weight: 700; letter-spacing: 4rpx; }
+.method-copy { margin-top: 7rpx; font-size: 20rpx; letter-spacing: 3rpx; opacity: .82; }
+.demo-badge { margin-left: auto; padding: 8rpx 12rpx; border: 1rpx solid rgba(255,255,255,.5); font-size: 18rpx; }
+.disclaimer { margin-top: 26rpx; padding-left: 20rpx; border-left: 6rpx solid var(--gold); }

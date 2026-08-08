@@ -1,0 +1,23 @@
+{
+  "envId": "{{CLOUDBASE_ENV_ID}}",
+  "framework": {
+    "name": "wishlint"
+  },
+  "functions": [
+    {
+      "name": "wish-engine",
+      "dir": "cloudfunctions/wish-engine",
+      "runtime": "Nodejs20.19",
+      "timeout": 60,
+      "memorySize": 512,
+      "installDependency": true,
+      "envVariables": {
+        "AI_PROVIDER": "cloudbase",
+        "AI_MODEL": "hy3",
+        "AI_ENABLED": "true",
+        "ALLOW_RULE_FALLBACK": "true",
+        "WISHLINT_DAILY_LIMIT": "10"
+      }
+    }
+  ]
+}

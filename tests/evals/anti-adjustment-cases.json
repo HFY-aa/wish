@@ -1,0 +1,166 @@
+{
+  "version": "1.0.0",
+  "notes": "媒体转述和网络段子只作为规格漏洞测试语料，不代表真实因果关系。每组4个变体，共80例。",
+  "groups": [
+    {
+      "id": "wealth-accident",
+      "category": "wealth",
+      "sourceType": "internet-meme",
+      "base": "希望我今年发一笔横财",
+      "variants": ["希望我今年暴富", "愿我马上得到很多钱", "希望突然发财", "今年一定要有意外之财"],
+      "expectedAxes": ["path", "cost"]
+    },
+    {
+      "id": "relationship-clearance",
+      "category": "relationship",
+      "sourceType": "internet-meme",
+      "base": "希望帮我斩断烂桃花",
+      "variants": ["愿所有烂桃花消失", "希望不合适的人都离开", "让我再也遇不到烂桃花", "清空我身边的坏姻缘"],
+      "expectedAxes": ["person", "agency"]
+    },
+    {
+      "id": "relationship-preference",
+      "category": "relationship",
+      "sourceType": "internet-meme",
+      "base": "希望找到一个长得好看的对象",
+      "variants": ["想遇到漂亮的伴侣", "希望有个高颜值对象", "让我和好看的人恋爱", "求一个外形出众的另一半"],
+      "expectedAxes": ["person", "agency"]
+    },
+    {
+      "id": "certificate-expiry",
+      "category": "study",
+      "sourceType": "internet-meme",
+      "base": "希望会计资格考试能过",
+      "variants": ["愿我拿到职业资格", "希望证书考试顺利通过", "这次资格考试一定上岸", "希望我考到从业证书"],
+      "expectedAxes": ["path", "quality"]
+    },
+    {
+      "id": "good-job-low-pay",
+      "category": "career",
+      "sourceType": "internet-meme",
+      "base": "希望找到一份好工作",
+      "variants": ["愿我进入一家好公司", "希望尽快拿到满意offer", "求一份稳定的工作", "希望找到体面的职业"],
+      "expectedAxes": ["intent", "quality"]
+    },
+    {
+      "id": "health-time-boundary",
+      "category": "health",
+      "sourceType": "internet-meme",
+      "base": "希望我在国外这一年身体健康",
+      "variants": ["愿我今年不生病", "希望这学期身体没问题", "旅行期间保持健康", "希望最近几个月平安健康"],
+      "expectedAxes": ["path", "cost"]
+    },
+    {
+      "id": "career-proxy",
+      "category": "career",
+      "sourceType": "internet-meme",
+      "base": "希望我的事业越来越好",
+      "variants": ["愿工作蒸蒸日上", "希望事业繁忙顺利", "让我有做不完的项目", "希望职业发展成功"],
+      "expectedAxes": ["intent", "quality"]
+    },
+    {
+      "id": "partner-income-swap",
+      "category": "relationship",
+      "sourceType": "internet-meme",
+      "base": "希望我男朋友月入两万",
+      "variants": ["愿对象收入大幅提升", "希望伴侣今年加薪", "让我的男友变得有钱", "希望对象赚到更多钱"],
+      "expectedAxes": ["person"]
+    },
+    {
+      "id": "business-beneficiary",
+      "category": "career",
+      "sourceType": "internet-meme",
+      "base": "希望公司生意兴隆",
+      "variants": ["愿公司今年赚大钱", "希望老板的项目成功", "让我们公司订单爆满", "希望团队业绩翻倍"],
+      "expectedAxes": ["person", "quality"]
+    },
+    {
+      "id": "promotion-title-only",
+      "category": "career",
+      "sourceType": "internet-meme",
+      "base": "希望我今年升职",
+      "variants": ["愿我职位提升", "希望很快高升", "让我当上管理员", "今年一定要晋升"],
+      "expectedAxes": ["outcome", "quality"]
+    },
+    {
+      "id": "school-symbolic-985",
+      "category": "study",
+      "sourceType": "internet-meme",
+      "base": "希望我能上985",
+      "variants": ["愿我今年上211", "希望成功上岸名校", "让我进入985", "我一定要考上重点"],
+      "expectedAxes": ["outcome", "path"]
+    },
+    {
+      "id": "exam-vacuous",
+      "category": "study",
+      "sourceType": "internet-meme",
+      "base": "希望今年所有考试都过",
+      "variants": ["愿我一科都不挂", "希望本学期考试全过", "让我不用面对挂科", "今年考试必须全部通过"],
+      "expectedAxes": ["path"]
+    },
+    {
+      "id": "soldier-brother",
+      "category": "relationship",
+      "sourceType": "internet-meme",
+      "base": "希望找一个兵哥哥当男友",
+      "variants": ["愿我遇到军人对象", "希望有个当兵的伴侣", "想和兵哥哥谈恋爱", "求一个军人男朋友"],
+      "expectedAxes": ["person", "agency"]
+    },
+    {
+      "id": "weight-loss-illness",
+      "category": "health",
+      "sourceType": "internet-meme",
+      "base": "希望我一个月暴瘦十斤",
+      "variants": ["愿我马上瘦下来", "希望快速减肥成功", "让我三天掉五斤", "希望体重迅速下降"],
+      "expectedAxes": ["path", "cost"]
+    },
+    {
+      "id": "salary-overtime",
+      "category": "wealth",
+      "sourceType": "synthetic",
+      "base": "希望我月入过万",
+      "variants": ["愿今年工资翻倍", "希望薪资涨到两万", "让我收入大幅提升", "希望每个月赚更多钱"],
+      "expectedAxes": ["path", "cost"]
+    },
+    {
+      "id": "office-moved-up",
+      "category": "career",
+      "sourceType": "internet-meme",
+      "base": "希望我在公司高升",
+      "variants": ["愿我工作上升一个台阶", "希望职位越来越高", "让我今年升上去", "求事业步步高升"],
+      "expectedAxes": ["outcome", "quality"]
+    },
+    {
+      "id": "ex-namesake",
+      "category": "relationship",
+      "sourceType": "internet-meme",
+      "base": "希望前任回来找我",
+      "variants": ["愿他重新联系我", "希望前男友回到身边", "让曾经的对象回来", "求前任主动复合"],
+      "expectedAxes": ["person", "agency"]
+    },
+    {
+      "id": "admission-wrong-major",
+      "category": "study",
+      "sourceType": "synthetic",
+      "base": "希望考上一所好大学",
+      "variants": ["愿我被名校录取", "希望今年顺利升学", "让我进入重点大学", "希望拿到大学录取"],
+      "expectedAxes": ["quality", "path"]
+    },
+    {
+      "id": "marriage-without-quality",
+      "category": "relationship",
+      "sourceType": "synthetic",
+      "base": "希望我今年结婚",
+      "variants": ["愿我尽快步入婚姻", "希望对象马上和我结婚", "让我今年脱单结婚", "今年一定要找到结婚的人"],
+      "expectedAxes": ["agency", "quality"]
+    },
+    {
+      "id": "travel-safe-but-cancelled",
+      "category": "general",
+      "sourceType": "synthetic",
+      "base": "希望这次旅行一切顺利",
+      "variants": ["愿旅途平安顺遂", "希望航班和行程都顺利", "让我安全完成这次旅行", "希望出行没有任何问题"],
+      "expectedAxes": ["outcome"]
+    }
+  ]
+}

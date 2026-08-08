@@ -1,0 +1,25 @@
+<view class="page-shell history-page">
+  <view class="archive-head rise-in">
+    <view class="eyebrow">PRIVATE ARCHIVE</view>
+    <view class="display-title small">封愿档案</view>
+    <view class="archive-count">{{wishes.length}} 件</view>
+  </view>
+
+  <view wx:if="{{loading}}" class="empty-state">正在调取档案……</view>
+  <view wx:elif="{{!wishes.length}}" class="paper-card empty-state">
+    <view class="empty-mark">空</view>
+    <view class="empty-title">还没有封存的愿望</view>
+    <view class="muted">只有你亲自确认后的祈愿文才会出现在这里。</view>
+    <button class="primary-btn" bindtap="goHome">去审一个愿望</button>
+  </view>
+  <view wx:else class="archive-list">
+    <view wx:for="{{wishes}}" wx:key="id" class="paper-card archive-item rise-in">
+      <view class="archive-strip"><text>WL—{{index + 1}}</text><text>{{item.displayDate}}</text></view>
+      <view class="archive-prayer" data-id="{{item.id}}" bindtap="openWish">{{item.finalPrayer}}</view>
+      <view class="archive-foot">
+        <view><text wx:for="{{item.lockedSafeguards}}" wx:key="*this" class="mini-tag">{{item}}</text></view>
+        <button class="delete-btn" data-id="{{item.id}}" catchtap="deleteWish">删除</button>
+      </view>
+    </view>
+  </view>
+</view>
